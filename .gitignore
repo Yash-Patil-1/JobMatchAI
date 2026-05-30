@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+venv/
+.env
+*.egg-info/
+dist/
+build/
+
+# Models (large files - download via setup script)
+data/models/
+models/
+
+# Database
+data/database/*.db
+
+# Uploads
+data/uploads/*
+!data/uploads/.gitkeep
+
+# Exports
+data/exports/*
+!data/exports/.gitkeep
+
+# Node
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

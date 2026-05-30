@@ -1,0 +1,280 @@
+@import "tailwindcss";
+
+/*
+ * Design System: Resend-inspired Obsidian Terminal
+ * Pure black canvas, hairline borders, electric blue accents.
+ * No shadows. No gradients on cards. Border-based elevation only.
+ *
+ * Tailwind v4 — CSS-based theme configuration
+ */
+
+@theme {
+  /* Brand */
+  --color-brand-blue: #3b9eff;
+  --color-brand-violet: #9281f7;
+
+  /* Accent (status) */
+  --color-accent-green: #3ad389;
+  --color-accent-red: #ff9592;
+  --color-accent-yellow: #ffca16;
+  --color-accent-blue: #70b8ff;
+  --color-accent-lavender: #baa7ff;
+
+  /* Neutrals (Obsidian scale) */
+  --color-void: #000000;
+  --color-surface: #0b0e14;
+  --color-rail: #292d30;
+  --color-smoke: #464a4d;
+  --color-ash: #6c6c6c;
+  --color-steel: #6e727a;
+  --color-fog: #a1a4a5;
+  --color-mist: #abafb4;
+  --color-frost: #f0f0f0;
+  --color-pure: #ffffff;
+
+  /* Typography */
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", "Fira Code", monospace;
+
+  /* Border radius */
+  --radius-badge: 6px;
+  --radius-btn: 6px;
+  --radius-tag: 10px;
+  --radius-card: 16px;
+  --radius-modal: 16px;
+  --radius-lg: 24px;
+
+  /* Animations */
+  --animate-fade-in: fade-in 0.3s ease-out forwards;
+  --animate-slide-up: slide-up 0.4s ease-out forwards;
+  --animate-score-fill: score-fill 1.2s ease-out forwards;
+
+  @keyframes fade-in {
+    from { opacity: 0; transform: translateY(8px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  @keyframes slide-up {
+    from { opacity: 0; transform: translateY(16px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  @keyframes score-fill {
+    from { stroke-dashoffset: 283; }
+    to { stroke-dashoffset: var(--score-offset); }
+  }
+}
+
+/* Base styles */
+@layer base {
+  * {
+    border-color: #292d30;
+  }
+
+  body {
+    background-color: var(--color-void);
+    color: var(--color-frost);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  ::selection {
+    background: rgba(59, 158, 255, 0.2);
+  }
+}
+
+/* Component classes */
+@utility card {
+  background-color: var(--color-void);
+  border: 1px solid var(--color-rail);
+  border-radius: var(--radius-card);
+  padding: 2rem;
+}
+
+@utility card-hover {
+  background-color: var(--color-void);
+  border: 1px solid var(--color-rail);
+  border-radius: var(--radius-card);
+  padding: 2rem;
+  transition: border-color 0.2s;
+  &:hover {
+    border-color: var(--color-smoke);
+  }
+}
+
+@utility btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.625rem 1.25rem;
+  border-radius: var(--radius-btn);
+  border: 1px solid var(--color-brand-blue);
+  color: var(--color-brand-blue);
+  font-weight: 500;
+  font-size: 0.875rem;
+  transition: all 0.2s;
+  &:hover {
+    background-color: rgba(59, 158, 255, 0.1);
+  }
+  &:active {
+    transform: scale(0.98);
+  }
+  &:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+  }
+}
+
+@utility btn-ghost {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.625rem 1.25rem;
+  border-radius: var(--radius-btn);
+  border: 1px solid var(--color-rail);
+  color: var(--color-fog);
+  font-weight: 500;
+  font-size: 0.875rem;
+  transition: all 0.2s;
+  &:hover {
+    border-color: var(--color-smoke);
+    color: var(--color-frost);
+  }
+}
+
+@utility btn-solid {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.625rem 1.25rem;
+  border-radius: var(--radius-btn);
+  background-color: var(--color-brand-blue);
+  color: var(--color-void);
+  font-weight: 600;
+  font-size: 0.875rem;
+  transition: all 0.2s;
+  &:hover {
+    opacity: 0.9;
+  }
+  &:active {
+    transform: scale(0.98);
+  }
+  &:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+  }
+}
+
+@utility input-field {
+  width: 100%;
+  background-color: var(--color-void);
+  border: 1px solid var(--color-rail);
+  border-radius: var(--radius-btn);
+  padding: 0.75rem 1rem;
+  color: var(--color-frost);
+  font-size: 0.875rem;
+  transition: border-color 0.2s;
+  &::placeholder {
+    color: var(--color-ash);
+  }
+  &:focus {
+    outline: none;
+    border-color: var(--color-brand-blue);
+  }
+}
+
+@utility skill-matched {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.25rem 0.625rem;
+  border-radius: var(--radius-tag);
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  border: 1px solid rgba(58, 211, 137, 0.4);
+  color: var(--color-accent-green);
+  background-color: rgba(58, 211, 137, 0.05);
+}
+
+@utility skill-missing {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.25rem 0.625rem;
+  border-radius: var(--radius-tag);
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  border: 1px solid rgba(255, 149, 146, 0.4);
+  color: var(--color-accent-red);
+  background-color: rgba(255, 149, 146, 0.05);
+}
+
+@utility skill-bonus {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.25rem 0.625rem;
+  border-radius: var(--radius-tag);
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  border: 1px solid rgba(186, 167, 255, 0.4);
+  color: var(--color-accent-lavender);
+  background-color: rgba(186, 167, 255, 0.05);
+}
+
+@utility skill-neutral {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.25rem 0.625rem;
+  border-radius: var(--radius-tag);
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  border: 1px solid var(--color-rail);
+  color: var(--color-fog);
+}
+
+@utility nav-link {
+  font-size: 0.875rem;
+  color: var(--color-fog);
+  transition: color 0.15s;
+  &:hover {
+    color: var(--color-frost);
+  }
+}
+
+@utility nav-link-active {
+  font-size: 0.875rem;
+  color: var(--color-frost);
+}
+
+/* Score gauge animation */
+.score-circle {
+  transition: stroke-dashoffset 1.2s ease-out;
+}
+
+/* Stagger animation for skill tags */
+.stagger-item {
+  opacity: 0;
+  animation: fade-in 0.3s ease-out forwards;
+}
+
+/* Scrollbar — minimal */
+::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-rail);
+  border-radius: 2px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-smoke);
+}

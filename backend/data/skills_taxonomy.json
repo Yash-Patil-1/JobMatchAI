@@ -1,0 +1,83 @@
+{
+  "categories": {
+    "programming_languages": {
+      "skills": ["Python", "JavaScript", "TypeScript", "Java", "C++", "C#", "Go", "Rust", "Ruby", "R", "Scala", "Kotlin", "Swift", "PHP"],
+      "relationships": {
+        "Python": ["Pandas", "NumPy", "Scikit-learn", "TensorFlow", "PyTorch", "Flask", "FastAPI", "Django", "Matplotlib", "Seaborn"],
+        "JavaScript": ["React", "Node.js", "TypeScript", "Vue.js", "Angular", "Next.js", "Express", "D3.js"],
+        "Java": ["Spring Boot", "Maven", "Gradle", "Hibernate", "JUnit"],
+        "C++": ["STL", "Boost", "CMake", "OpenCV"],
+        "R": ["ggplot2", "dplyr", "tidyverse", "Shiny"]
+      }
+    },
+    "machine_learning": {
+      "skills": ["Machine Learning", "Deep Learning", "NLP", "Computer Vision", "Reinforcement Learning", "Supervised Learning", "Unsupervised Learning"],
+      "relationships": {
+        "Machine Learning": ["Scikit-learn", "XGBoost", "LightGBM", "Random Forest", "SVM", "Linear Regression", "Logistic Regression"],
+        "Deep Learning": ["CNN", "RNN", "LSTM", "Transformer", "GAN", "Autoencoder", "ResNet", "BERT", "GPT"],
+        "NLP": ["BERT", "GPT", "SpaCy", "NLTK", "Sentiment Analysis", "NER", "Text Classification", "Transformers", "Word2Vec"],
+        "Computer Vision": ["OpenCV", "YOLO", "Object Detection", "Image Classification", "Segmentation", "CNN"],
+        "Reinforcement Learning": ["Q-Learning", "Policy Gradient", "OpenAI Gym", "Stable Baselines"]
+      }
+    },
+    "data_engineering": {
+      "skills": ["SQL", "ETL", "Data Pipelines", "Data Warehousing", "Big Data"],
+      "relationships": {
+        "SQL": ["PostgreSQL", "MySQL", "SQLite", "SQL Server", "Oracle"],
+        "Big Data": ["Spark", "Hadoop", "Kafka", "Hive", "Flink"],
+        "ETL": ["Airflow", "Luigi", "dbt", "Prefect"],
+        "Data Pipelines": ["Airflow", "Kafka", "Spark", "Celery"]
+      }
+    },
+    "databases": {
+      "skills": ["PostgreSQL", "MySQL", "MongoDB", "Redis", "Elasticsearch", "SQLite", "Cassandra", "Neo4j"],
+      "relationships": {
+        "PostgreSQL": ["SQL", "PL/pgSQL", "PostGIS"],
+        "MongoDB": ["NoSQL", "Mongoose", "Aggregation"],
+        "Redis": ["Caching", "Pub/Sub", "Celery"],
+        "Elasticsearch": ["Kibana", "Logstash", "ELK Stack"]
+      }
+    },
+    "cloud_devops": {
+      "skills": ["AWS", "Azure", "GCP", "Docker", "Kubernetes", "Terraform", "CI/CD"],
+      "relationships": {
+        "AWS": ["S3", "EC2", "Lambda", "SageMaker", "RDS", "DynamoDB"],
+        "Docker": ["Kubernetes", "Docker Compose", "Container"],
+        "Kubernetes": ["Helm", "Istio", "kubectl"],
+        "CI/CD": ["Jenkins", "GitHub Actions", "GitLab CI", "CircleCI"]
+      }
+    },
+    "web_development": {
+      "skills": ["React", "Angular", "Vue.js", "Node.js", "Django", "Flask", "FastAPI", "Next.js"],
+      "relationships": {
+        "React": ["Redux", "React Router", "Hooks", "Context API", "Next.js"],
+        "Node.js": ["Express", "NestJS", "Socket.io", "npm"],
+        "Django": ["Django REST Framework", "Celery", "ORM"],
+        "FastAPI": ["Pydantic", "Uvicorn", "SQLAlchemy", "async"]
+      }
+    },
+    "data_visualization": {
+      "skills": ["Tableau", "Power BI", "Matplotlib", "Seaborn", "Plotly", "D3.js", "Grafana"],
+      "relationships": {
+        "Tableau": ["Dashboard Design", "Data Storytelling", "Calculated Fields"],
+        "Matplotlib": ["Seaborn", "Plotly", "Data Visualization"],
+        "D3.js": ["SVG", "Interactive Charts", "JavaScript"]
+      }
+    },
+    "soft_skills": {
+      "skills": ["Agile", "Scrum", "Communication", "Leadership", "Problem Solving", "Teamwork"],
+      "relationships": {
+        "Agile": ["Scrum", "Kanban", "Sprint Planning", "Retrospective"],
+        "Scrum": ["Scrum Master", "Product Owner", "Sprint", "Backlog"]
+      }
+    },
+    "cybersecurity": {
+      "skills": ["Cybersecurity", "Penetration Testing", "Ethical Hacking", "Network Security", "OWASP"],
+      "relationships": {
+        "Cybersecurity": ["Penetration Testing", "Vulnerability Assessment", "SIEM", "Firewall"],
+        "Ethical Hacking": ["CEH", "Metasploit", "Burp Suite", "Nmap", "Wireshark"],
+        "Network Security": ["Firewall", "IDS/IPS", "VPN", "SSL/TLS"]
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+Data Scientist - Machine Learning
+
+Company: TechCorp India
+Location: Mumbai, Maharashtra
+
+About the Role:
+We are looking for a Data Scientist with strong experience in Machine Learning and NLP to join our AI team. You will work on building production ML systems that process millions of data points daily.
+
+Required Skills:
+- Python (3+ years)
+- Machine Learning (Scikit-learn, XGBoost)
+- Deep Learning (TensorFlow or PyTorch)
+- NLP (SpaCy, BERT, Transformers)
+- SQL and data manipulation (Pandas, NumPy)
+- Experience with model deployment
+
+Preferred Skills:
+- Computer Vision experience
+- Cloud platforms (AWS/GCP)
+- Docker and Kubernetes
+- MLOps practices
+- Spark or big data tools
+
+Experience Level: Mid-Senior (3-5 years)
+
+Education: B.Tech/M.Tech in CS, IT, or related field
+
+Responsibilities:
+- Design and implement ML models for production
+- Build NLP pipelines for text analysis
+- Collaborate with engineering teams on model deployment
+- Conduct A/B testing and model evaluation
+- Mentor junior data scientists

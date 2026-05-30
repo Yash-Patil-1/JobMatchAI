@@ -1,0 +1,43 @@
+Yash Patil
+yashpatil7714@gmail.com | +91 9876543210 | Thane, Maharashtra
+GitHub: github.com/Yash-Patil-1 | Website: yashpatil.online
+
+SUMMARY
+Passionate IT professional with expertise in Data Science, Machine Learning, and Cybersecurity. 
+B.Tech in Information Technology with CEH certification. Experienced in building end-to-end 
+ML pipelines, NLP systems, and web applications.
+
+SKILLS
+Programming: Python, JavaScript, TypeScript, SQL, Bash
+Machine Learning: Scikit-learn, TensorFlow, PyTorch, XGBoost, NLP, Deep Learning
+Data: Pandas, NumPy, Matplotlib, Seaborn, Plotly, Jupyter
+Web: React, Node.js, FastAPI, Flask, HTML, CSS, TailwindCSS
+Databases: PostgreSQL, MongoDB, SQLite, Redis
+Tools: Git, GitHub, Linux, Docker, VS Code
+Security: Penetration Testing, Network Security, OWASP, Wireshark, Nmap
+
+EXPERIENCE
+Data Science Intern | TechCorp Solutions | Jan 2025 - Jun 2025
+- Built NLP pipeline for resume parsing using SpaCy and BERT embeddings
+- Developed recommendation engine using collaborative filtering
+- Improved model accuracy by 15% through feature engineering
+- Deployed ML models using FastAPI with real-time inference
+
+Web Developer | Freelance | 2023 - 2024
+- Built 5+ full-stack web applications using React and Node.js
+- Implemented responsive designs with TailwindCSS
+- Integrated REST APIs and database systems
+
+EDUCATION
+B.Tech in Information Technology | 2021 - 2025
+Mumbai University | CGPA: 8.5/10
+
+CERTIFICATIONS
+- CEH (Certified Ethical Hacker) - EC-Council
+- Python for Data Science - Coursera
+- Machine Learning Specialization - Stanford Online
+
+PROJECTS
+- JobMatchAI: AI-powered resume-job matching with semantic search
+- StockCast: Multi-modal stock forecasting with LSTM + sentiment analysis
+- Network Intrusion Detector: ML-based anomaly detection system
